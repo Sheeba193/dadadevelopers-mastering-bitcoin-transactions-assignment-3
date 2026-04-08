@@ -9,3 +9,32 @@ Using the above transaction hex
 
 Here is the link to the transaction detail on mempool.space
 https://mempool.space/tx/04f487fe9754a925c2e96492afeab47e7c839d0582eef80b3ecc9ca3afa05842*
+
+
+# Bitcoin Transaction Decoder Solution
+
+## Overview
+
+This project manually and programmatically decodes a Bitcoin SegWit transaction from raw hexadecimal format.
+
+## Files
+
+* `decoder.py` – Python script that decodes Bitcoin transaction hex
+* `manual_decode.md` – Manual field-by-field breakdown of the provided transaction
+* `output.txt` – Program output from decoding the provided transaction
+
+## How to Run
+
+```bash
+python decoder.py
+```
+
+## Test Transaction
+
+The script was tested using the provided transaction hex from the assignment.
+
+## Features
+
+* Supports SegWit transaction detection
+* Parses inputs, outputs, witness data, and locktime
+* Handles Bitcoin VarInts
